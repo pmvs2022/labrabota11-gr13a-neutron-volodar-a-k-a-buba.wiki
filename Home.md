@@ -15,7 +15,7 @@
   - [Diagram of application files](https://pmvs2022.github.io/labrabota11-gr13a-neutron-volodar-a-k-a-buba/fileChart)
   - [Additional specification](https://pmvs2022.github.io/labrabota11-gr13a-neutron-volodar-a-k-a-buba/specification)
   - [Database schema](https://pmvs2022.github.io/labrabota11-gr13a-neutron-volodar-a-k-a-buba/databaseSchema)
-  - [Project presentation]((https://pmvs2022.github.io/labrabota11-gr13a-neutron-volodar-a-k-a-buba/presentation)
+  - [Project presentation](https://pmvs2022.github.io/labrabota11-gr13a-neutron-volodar-a-k-a-buba/presentation)
 
 # Contributing
 
