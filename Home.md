@@ -11,11 +11,11 @@
 
 ***Pages:***
 
-  - [Additional Specification](https://github.com/pmvs2022/labrabota11-gr13a-neutron-volodar-a-k-a-buba/wiki/Additional-Specification)
-  - [DataBase Sceme](https://github.com/pmvs2022/labrabota11-gr13a-neutron-volodar-a-k-a-buba/wiki/DataBase-Sceme)
-  - [Files Diagram](https://github.com/pmvs2022/labrabota11-gr13a-neutron-volodar-a-k-a-buba/wiki/Files-Diagram)
-  - [Functional Requirements](https://github.com/pmvs2022/labrabota11-gr13a-neutron-volodar-a-k-a-buba/wiki/Functional-Requirements)
-  - [Presentation](https://github.com/pmvs2022/labrabota11-gr13a-neutron-volodar-a-k-a-buba/wiki/Presentation)
+  - [Functional requirements]((https://pmvs2022.github.io/labrabota11-gr13a-neutron-volodar-a-k-a-buba/requirements)
+  - [Diagram of application files]((https://pmvs2022.github.io/labrabota11-gr13a-neutron-volodar-a-k-a-buba/fileChart)
+  - [Additional specification](https://pmvs2022.github.io/labrabota11-gr13a-neutron-volodar-a-k-a-buba/specification)
+  - [Database schema]((https://pmvs2022.github.io/labrabota11-gr13a-neutron-volodar-a-k-a-buba/databaseSchema)
+  - [Project presentation]((https://pmvs2022.github.io/labrabota11-gr13a-neutron-volodar-a-k-a-buba/presentation)
 
 # Contributing
 
