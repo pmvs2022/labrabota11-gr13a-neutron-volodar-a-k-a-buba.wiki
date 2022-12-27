@@ -9,7 +9,7 @@
   - App uses SharedPreferences to store quizes results and display the best one.
   - App constists of multiple views, created by Jetpack Compose.
 
-***Pages:***
+# Pages
 
   - [Functional requirements](https://pmvs2022.github.io/labrabota11-gr13a-neutron-volodar-a-k-a-buba/requirements)
   - [Diagram of application files](https://pmvs2022.github.io/labrabota11-gr13a-neutron-volodar-a-k-a-buba/fileChart)
